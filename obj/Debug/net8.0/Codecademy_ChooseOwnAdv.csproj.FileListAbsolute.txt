@@ -1,0 +1,14 @@
+C:\Users\Ei8\source\repos\Playground\Codecademy_ChooseOwnAdv\bin\Debug\net8.0\Codecademy_ChooseOwnAdv.exe
+C:\Users\Ei8\source\repos\Playground\Codecademy_ChooseOwnAdv\bin\Debug\net8.0\Codecademy_ChooseOwnAdv.deps.json
+C:\Users\Ei8\source\repos\Playground\Codecademy_ChooseOwnAdv\bin\Debug\net8.0\Codecademy_ChooseOwnAdv.runtimeconfig.json
+C:\Users\Ei8\source\repos\Playground\Codecademy_ChooseOwnAdv\bin\Debug\net8.0\Codecademy_ChooseOwnAdv.dll
+C:\Users\Ei8\source\repos\Playground\Codecademy_ChooseOwnAdv\bin\Debug\net8.0\Codecademy_ChooseOwnAdv.pdb
+C:\Users\Ei8\source\repos\Playground\Codecademy_ChooseOwnAdv\obj\Debug\net8.0\Codecademy_ChooseOwnAdv.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ei8\source\repos\Playground\Codecademy_ChooseOwnAdv\obj\Debug\net8.0\Codecademy_ChooseOwnAdv.AssemblyInfoInputs.cache
+C:\Users\Ei8\source\repos\Playground\Codecademy_ChooseOwnAdv\obj\Debug\net8.0\Codecademy_ChooseOwnAdv.AssemblyInfo.cs
+C:\Users\Ei8\source\repos\Playground\Codecademy_ChooseOwnAdv\obj\Debug\net8.0\Codecademy_ChooseOwnAdv.csproj.CoreCompileInputs.cache
+C:\Users\Ei8\source\repos\Playground\Codecademy_ChooseOwnAdv\obj\Debug\net8.0\Codecademy_ChooseOwnAdv.dll
+C:\Users\Ei8\source\repos\Playground\Codecademy_ChooseOwnAdv\obj\Debug\net8.0\refint\Codecademy_ChooseOwnAdv.dll
+C:\Users\Ei8\source\repos\Playground\Codecademy_ChooseOwnAdv\obj\Debug\net8.0\Codecademy_ChooseOwnAdv.pdb
+C:\Users\Ei8\source\repos\Playground\Codecademy_ChooseOwnAdv\obj\Debug\net8.0\Codecademy_ChooseOwnAdv.genruntimeconfig.cache
+C:\Users\Ei8\source\repos\Playground\Codecademy_ChooseOwnAdv\obj\Debug\net8.0\ref\Codecademy_ChooseOwnAdv.dll
